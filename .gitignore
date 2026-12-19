@@ -1,0 +1,12 @@
+# .NET / Visual Studio build outputs
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.cache
+
+# Runtime data files
+lab_data.json
+lab_data.json.bak
+lab_data.json.tmp
